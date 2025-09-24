@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Panchayat Tax & Dues System</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    html {
+      scroll-behavior: "scroll-smooth scroll-pt-24";
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+<nav class="bg-white shadow-md fixed w-full z-50">
+  <div class="flex items-center justify-between py-4 px-6">
+
+    <!-- Left: Logo + Heading -->
+    <div class="flex items-center space-x-3">
+      <img src="digitalpanchy.jpg" alt="Logo" class="h-14 w-auto">
+      <h1 class="text-2xl font-bold text-purple-600">DIGITAL PANCHAYAT</h1>
+    </div>
+
+    <!-- Center: Menu -->
+    <ul class="hidden md:flex space-x-10 text-gray-700 font-semibold text-lg ml-12">
+      <li><a href="#services" class="hover:text-green-600">Services</a></li>
+      <li><a href="#about" class="hover:text-green-600">About</a></li>
+      <li><a href="#impact" class="hover:text-green-600">Impact</a></li>
+      <li><a href="#contact" class="hover:text-green-600">Contact</a></li>
+    </ul>
+
+    <!-- Right: Profile + Mobile Menu -->
+    <div class="flex items-center space-x-4">
+      <!-- Profile Button -->
+      <button onclick="toggleModal()" class="hidden md:flex items-center focus:outline-none">
+        <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center text-white">
+          <i data-feather="user"></i>
+        </div>
+      </button>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn"
+              class="md:hidden text-gray-600 hover:text-purple-600 focus:outline-none transition transform hover:scale-110">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+             xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-gray-100 shadow-md">
+    <ul class="flex flex-col space-y-4 p-4 text-gray-700 font-semibold text-lg">
+      <li><a href="#services" class="hover:text-green-600">Services</a></li>
+      <li><a href="#about" class="hover:text-green-600">About</a></li>
+      <li><a href="#impact" class="hover:text-green-600">Impact</a></li>
+      <li><a href="#contact" class="hover:text-green-600">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+
+  <!-- Hero Section with Background Video -->
+  <section class="relative h-screen flex flex-col justify-center items-center text-white text-center overflow-hidden">
+    
+    <!-- Background Video -->
+    <video autoplay muted loop class="absolute top-2 left-0 w-full h-full object-cover z-0">
+      <source src="bg.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay -->
+    <div class="absolute top-0 left-0 w-full h-full bg-black bg-opacity-50 z-10"></div>
+
+    <!-- Content -->
+    <div class="relative z-20">
+      <h2 class="text-5xl font-bold mb-6">Digital Panchayat Tax & Dues Management</h2>
+      <p class="text-lg mb-8 max-w-2xl mx-auto">A transparent and easy way for villagers to pay and track taxes like Home, Property, Cleaning, Streetlight, and Water dues with instant verified receipts.</p>
+      <a href="#services" class="bg-white text-green-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100">Explore Services</a>
+    </div>
+
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 bg-white">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Our Services</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+  <h4 class="text-xl font-semibold mb-2">🏠 Home Tax</h4>
+  <p>Pay and track your home taxes instantly with receipts.</p>
+  <a href="home-tax.html" class="text-green-600 font-semibold hover:underline">Pay Now →</a>
+</div>
+
+        <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+  <h4 class="text-xl font-semibold mb-2">🏡 Property Tax</h4>
+  <p>Secure, digital, and hassle-free property tax payments.</p>
+  <a href="property-tax.html" class="text-green-600 font-semibold hover:underline">Pay Now →</a>
+</div>
+
+       <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+  <h4 class="text-xl font-semibold mb-2">🧹 Cleaning Tax</h4>
+  <p>Support community cleanliness with transparent payments.</p>
+  <a href="cleaning-tax.html" class="text-green-600 font-semibold hover:underline">Pay Now →</a>
+</div>
+
+        <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+          <h4 class="text-xl font-semibold mb-2">💡 Streetlight Tax</h4>
+          <p>Contribute to well-lit streets in your village.</p>
+           <a href="streetlight-tax.html" class="text-green-600 font-semibold hover:underline">Pay Now →</a>
+          
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+          <h4 class="text-xl font-semibold mb-2">🚰 Water Tax</h4>
+          <p>Ensure safe and reliable water supply through digital payments.</p>
+          <a href="water-tax.html" class="text-green-600 font-semibold hover:underline">Pay Now →</a>
+        </div>
+        <div class="bg-gray-100 rounded-xl shadow-lg p-6 hover:shadow-xl">
+          <h4 class="text-xl font-semibold mb-2">📑 Other Dues</h4>
+          <p>Pay and keep track of all other Panchayat dues in one place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">Why Choose PanchayatPay?</h3>
+      <p class="max-w-2xl mx-auto">Our system eliminates manual errors, ensures transparency, and builds trust in Panchayat-level financial management. With instant verified receipts and an easy-to-use platform, villagers get full control over their tax history.</p>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact" class="py-16 bg-white">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Impact on Villages</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-green-100 rounded-lg shadow-md">
+          <h4 class="text-xl font-semibold mb-2">✔ Transparency</h4>
+          <p>Every payment is recorded and verifiable.</p>
+        </div>
+        <div class="p-6 bg-green-100 rounded-lg shadow-md">
+          <h4 class="text-xl font-semibold mb-2">✔ Trust</h4>
+          <p>Villagers gain confidence in Panchayat records.</p>
+        </div>
+        <div class="p-6 bg-green-100 rounded-lg shadow-md">
+          <h4 class="text-xl font-semibold mb-2">✔ Convenience</h4>
+          <p>Payments and receipts accessible anytime, anywhere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-green-700 text-white py-10">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-xl font-semibold mb-4">Contact PanchayatPay</h3>
+      <p>Email: support@panchayatpay.in | Phone: +91-9373824459</p>
+      <p class="mt-4">© 2025 PanchayatPay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Login/Register Modal -->
+  <div id="authModal" class="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center hidden z-50">
+    <div class="bg-white rounded-lg shadow-lg w-96 p-6 relative z-50">
+      <h3 class="text-2xl font-bold mb-4 text-center text-green-600" id="modalTitle">Login</h3>
+      
+      <!-- Login Form -->
+      <form id="loginForm">
+        <input type="email" placeholder="Email" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <input type="password" placeholder="Password" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <button type="submit" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700">Login</button>
+        <p class="text-center mt-4 text-sm">Don’t have an account? 
+          <a href="javascript:void(0)" onclick="showRegister()" class="text-green-600 font-semibold">Register</a>
+        </p>
+      </form>
+
+      <!-- Register Form (hidden by default) -->
+      <form id="registerForm" class="hidden">
+        <input type="text" placeholder="Full Name" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <input type="email" placeholder="Email" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <input type="password" placeholder="Password" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <input type="password" placeholder="Confirm Password" class="w-full mb-3 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+        <button type="submit" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700">Register</button>
+        <p class="text-center mt-4 text-sm">Already have an account? 
+          <a href="javascript:void(0)" onclick="showLogin()" class="text-green-600 font-semibold">Login</a>
+        </p>
+      </form>
+
+      <!-- Close Button -->
+      <button onclick="toggleModal()" class="absolute top-2 right-2 text-gray-500 hover:text-black text-xl">&times;</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    feather.replace();
+
+    function toggleModal() {
+      document.getElementById("authModal").classList.toggle("hidden");
+    }
+
+    function showRegister() {
+      document.getElementById("loginForm").classList.add("hidden");
+      document.getElementById("registerForm").classList.remove("hidden");
+      document.getElementById("modalTitle").innerText = "Register";
+    }
+
+    function showLogin() {
+      document.getElementById("registerForm").classList.add("hidden");
+      document.getElementById("loginForm").classList.remove("hidden");
+      document.getElementById("modalTitle").innerText = "Login";
+    }
+    
+  // Toggle Mobile Menu
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+  </script>
+
+</body>
+</html>
